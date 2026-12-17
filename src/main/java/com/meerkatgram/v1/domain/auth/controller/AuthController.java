@@ -1,6 +1,5 @@
 package com.meerkatgram.v1.domain.auth.controller;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.meerkatgram.v1.domain.auth.request.LoginRequestDTO;
 import com.meerkatgram.v1.domain.auth.response.AuthResponseDTO;
 import com.meerkatgram.v1.domain.auth.service.AuthService;

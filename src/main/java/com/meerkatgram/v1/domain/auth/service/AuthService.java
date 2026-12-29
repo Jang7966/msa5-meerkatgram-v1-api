@@ -30,7 +30,7 @@ public class AuthService {
         
         // 탈퇴 여부 확인
         if(user.getIsWithdraw()) {
-            throw new BusinessException(CustomErrorCode.ALREADY_LOGGED_IN_ERROR, "탈퇴한 회원입니다.");
+            throw new BusinessException(CustomErrorCode.LOGIN_FAILED_ERROR, "탈퇴한 회원입니다.");
         }
         
         // 비밀번호 체크
